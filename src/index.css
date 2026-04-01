@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Base button */
+.btn {
+  @apply font-bold py-2 px-4  rounded w-full transition;
+}
+
+/* Primary Button */
+.btn-primary {
+  @apply btn bg-blue-700 text-white;
+}
+.btn-primary:hover {
+  @apply bg-blue-700/80;
+}
+
+
+
+/* Transparent Button */
+.btn-transparent {
+  @apply btn border border-blue-600;
+}
+.btn-transparent:hover {
+  @apply bg-blue-600/50;
+}
